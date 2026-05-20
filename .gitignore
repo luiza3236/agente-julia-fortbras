@@ -1,0 +1,39 @@
+# Segredos — NUNCA versionar
+.env
+
+# Ambiente virtual Python
+venv/
+.venv/
+env/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Banco de dados local
+*.db
+*.sqlite
+*.sqlite3
+
+# Banco vetorial (gerado automaticamente pelo loader)
+data/chroma_db/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# SO
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Docker
+*.env.prod

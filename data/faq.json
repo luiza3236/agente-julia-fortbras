@@ -1,0 +1,476 @@
+[
+  {
+    "id": "tel_001",
+    "category": "Telecom",
+    "question": "Como solicito um chip corporativo?",
+    "answer": "Envie sua solicitação pelo Falafort.\nNo Fluig: CSC > Compras > Chip > Solicitação de chip – Linha corporativa\n\nPreencha todas as informações adicionais para agilizar o atendimento.\n\nOu acesse diretamente pelo link:\nhttps://fluig.fortbras.com.br:8444/portal/p/01/pageworkflowview?processID=falafort&coddep=1&codcel=1&codgrup=365&codatv=1556",
+    "keywords": ["chip", "corporativo", "linha", "celular", "telefone", "sim", "solicitar chip"],
+    "variations": [
+      "preciso de um chip novo",
+      "como pedir chip corporativo",
+      "quero uma linha corporativa",
+      "preciso de linha de telefone"
+    ]
+  },
+  {
+    "id": "tel_002",
+    "category": "Telecom",
+    "question": "O que fazer se a internet corporativa estiver lenta ou fora do ar?",
+    "answer": "Abra um chamado pelo Falafort.\nNo Fluig: Tecnologia da Informação > E-mail e Internet > Demandas TI > Internet\nOu use o link direto: https://fluig.fortbras.com.br:8444/portal/p/01/pageworkflowview?processID=falafort&coddep=24&codcel=242&codgrup=234&codatv=686\n\nInclua informações importantes: horário do início da falha, se é lentidão ou queda total, se houve falta de energia e outros detalhes que ajudem no atendimento.\n\nCaso crítico: abra o chamado no Falafort e avise o time de TI pelo WhatsApp exclusivo: https://wa.me/5511971724347",
+    "keywords": ["internet", "lenta", "fora do ar", "sem internet", "wi-fi", "rede", "conexão", "TI"],
+    "variations": [
+      "internet caiu",
+      "sem conexão",
+      "internet não funciona",
+      "rede lenta",
+      "sem acesso à internet"
+    ]
+  },
+  {
+    "id": "tel_003",
+    "category": "Telecom",
+    "question": "Meu telefone fixo não funciona, o que fazer?",
+    "answer": "Abra um chamado pelo Falafort.\nNo Fluig: Tecnologia da Informação > Telefonia > Demandas TI > Telefone Fixo\nOu use o link direto: https://fluig.fortbras.com.br:8444/portal/p/01/pageworkflowview?processID=falafort&coddep=24&codcel=247&codgrup=234&codatv=694\n\nInclua informações importantes: horário do início da falha, se está completamente mudo ou se são falhas pontuais e outros detalhes que ajudem no atendimento.\n\nCaso crítico: abra o chamado no Falafort e avise o time de TI pelo WhatsApp exclusivo: https://wa.me/5511971724347",
+    "keywords": ["telefone fixo", "ramal", "fixo com problema", "telefone mudo", "ramal sem som"],
+    "variations": [
+      "ramal não funciona",
+      "telefone fixo com defeito",
+      "ramal mudo",
+      "telefone fixo sem linha"
+    ]
+  },
+  {
+    "id": "tel_004",
+    "category": "Telecom",
+    "question": "Meu celular não faz ligação, está sem sinal ou com mensagem de bloqueio. Como consigo ajuda pra resolver?",
+    "answer": "Abra um chamado pelo Falafort.\nNo Fluig: Tecnologia da Informação > Telefonia > Demandas TI > Telefone Móvel\nOu use o link direto: https://fluig.fortbras.com.br:8444/portal/p/01/pageworkflowview?processID=falafort&coddep=24&codcel=247&codgrup=234&codatv=695\n\nInclua informações importantes: horário do início da falha, se está completamente mudo ou se são falhas pontuais e outros detalhes que ajudem no atendimento. Se o telefone tiver mensagem de bloqueio, favor informar a mensagem que aparece na tela ou a mensagem que ouviu na tentativa de ligação.\n\nCaso crítico: abra o chamado no Falafort e avise o time de TI pelo WhatsApp exclusivo: https://wa.me/5511971724347\n\nO TI vai avaliar se é uma falha no aparelho ou na linha. Se a falha for apenas na linha ou chip, o caso será direcionado para o time de CSC Telecom.",
+    "keywords": ["celular bloqueado", "sem sinal", "celular sem ligação", "linha bloqueada", "telefone celular com problema"],
+    "variations": [
+      "celular não liga",
+      "sem sinal no celular",
+      "celular bloqueado",
+      "não consigo fazer ligação",
+      "celular corporativo com problema"
+    ]
+  },
+  {
+    "id": "tel_005",
+    "category": "Telecom",
+    "question": "Telefone móvel foi perdido ou roubado. O que devo fazer?",
+    "answer": "Faça contato com o time de CSC Telecom para bloqueio da linha imediatamente, via WhatsApp, no número 27996499410!\n\nApós isso, necessário boletim de ocorrência e informar ao TI para solicitar novo equipamento.\n\nAbra sua solicitação pelo Falafort.\nNo Fluig: Tecnologia da Informação > Telefonia > Demandas TI > Telefone Móvel\nOu use o link direto: https://fluig.fortbras.com.br:8444/portal/p/01/pageworkflowview?processID=falafort&coddep=24&codcel=247&codgrup=234&codatv=695\n\nInclua informações do ocorrido, anexando o boletim de ocorrências para então solicitar autorização. Isso deve ocorrer antes de abrir o pedido de novo equipamento!\n\nO TI vai avaliar, e autorizando nova compra, seguir com requisição de compra de novo equipamento, anexando a autorização do TI no chamado anterior.",
+    "keywords": ["celular perdido", "celular roubado", "perda celular", "roubo celular", "furto telefone"],
+    "variations": [
+      "perdi meu celular corporativo",
+      "roubaram meu celular",
+      "celular furtado",
+      "o que fazer se perder o celular"
+    ]
+  },
+  {
+    "id": "tel_006",
+    "category": "Telecom",
+    "question": "Qual procedimento para casos em que o colaborador saiu da empresa e não devolveu o chip corporativo?",
+    "answer": "Faça contato com o time de CSC Telecom para bloqueio da linha imediatamente, via WhatsApp, no número 27996499410!\n\nApós isso, abra chamado para solicitar novo chip, mas lembre de citar a linha existente nas observações!\n\nEssa solicitação deve ser aberta no Fluig:\nCSC > Compras > Chip > Solicitação de chip – Linha corporativa\n\nOu acesse diretamente pelo link:\nhttps://fluig.fortbras.com.br:8444/portal/p/01/pageworkflowview?processID=falafort&coddep=1&codcel=1&codgrup=365&codatv=1556",
+    "keywords": ["colaborador demitido chip", "chip não devolvido", "desligamento chip", "linha colaborador saiu"],
+    "variations": [
+      "funcionário saiu sem devolver chip",
+      "colaborador desligado com chip",
+      "preciso bloquear linha de ex-funcionário"
+    ]
+  },
+  {
+    "id": "com_001",
+    "category": "Compras",
+    "question": "Como faço recebimento das mercadorias?",
+    "answer": "PASSO 1 – Acesse o Fluig com seu login e senha. No menu lateral acesse: Processos → Central de Tarefas ou Processos → Tarefas Sob Minha Gerência. Localize a tarefa de Recebimento de Mercadorias e clique para abrir.\n\nPASSO 2 – No formulário, localize a lista de itens do pedido e clique no botão de Recebimento ao lado de cada produto.\n\nPASSO 3 – Preencha os campos obrigatórios: Quantidade recebida, Data de Recebimento e Número da Nota Fiscal (NF).\n\nApós preencher: clique em Salvar (botão verde) para registrar o item.",
+    "keywords": ["recebimento", "mercadoria", "nota fiscal", "NF", "entrada de produto", "receber pedido"],
+    "variations": [
+      "como receber mercadoria no sistema",
+      "chegou mercadoria o que faço",
+      "como dar baixa no recebimento",
+      "como confirmar recebimento de pedido"
+    ]
+  },
+  {
+    "id": "com_002",
+    "category": "Compras",
+    "question": "Como abrir solicitação para compras locais ou emergenciais?",
+    "answer": "Acesse: Fluig > home (Falafort) > PRÉ-APROVAÇÕES > MATERIAL DE USO E CONSUMO > (escolha onde se encaixa o material).\n\nOrientações importantes:\n• Ter ao menos 3 cotações;\n• A compra deve ser faturada (com prazo para pagamento);\n• A compra não pode ultrapassar o saldo concedido na BR Supply ou o saldo interno;\n• Com as cotações em mãos, abra o falafort de pré-aprovação para o setor de Compras, informando o motivo da compra emergencial.",
+    "keywords": ["compra local", "compra emergencial", "material acabou", "pré-aprovação", "cotação", "compra urgente"],
+    "variations": [
+      "meu material acabou o que faço",
+      "preciso comprar algo urgente",
+      "como solicitar compra fora da BR Supply",
+      "compra de emergência"
+    ]
+  },
+  {
+    "id": "com_003",
+    "category": "Compras",
+    "question": "Após a compra local ou emergencial, como dar entrada na nota fiscal?",
+    "answer": "Deve abrir um chamado para lançamento da NF em Indiretos, e indicar o número do falafort de pré-aprovação (de liberação da compra).",
+    "keywords": ["lançamento NF", "entrada nota fiscal", "NF compra local", "dar entrada NF", "lançar nota"],
+    "variations": [
+      "fiz a compra e agora",
+      "como lançar a nota fiscal da compra",
+      "como registrar nota de compra local"
+    ]
+  },
+  {
+    "id": "com_004",
+    "category": "Compras",
+    "question": "Como proceder se necessitar de algum material com urgência?",
+    "answer": "Primeiramente buscar orientação caso ainda não tenha passado por esse processo. Para fazer aquisições locais, sempre será necessário a liberação de um setor específico, de acordo com o item que necessitem.\n\nAcesse: Fluig > Falafort > PRÉ-APROVAÇÕES > MATERIAL DE USO E CONSUMO e abra solicitação com justificativa de urgência.",
+    "keywords": ["material urgente", "necessidade urgente", "aquisição urgente", "compra com prioridade"],
+    "variations": [
+      "preciso de material urgente",
+      "como comprar algo com urgência",
+      "material faltando urgente"
+    ]
+  },
+  {
+    "id": "com_005",
+    "category": "Compras",
+    "question": "Como proceder se a compra da BR Supply chegar avariada?",
+    "answer": "Abrir um SAC no portal da BR Supply para comunicar o ocorrido.",
+    "keywords": ["avaria BR Supply", "produto avariado", "compra danificada", "SAC BR Supply", "produto chegou danificado"],
+    "variations": [
+      "recebi produto avariado da BR Supply",
+      "produto da BR Supply veio com defeito",
+      "como abrir SAC na BR Supply"
+    ]
+  },
+  {
+    "id": "fac_001",
+    "category": "Facilities",
+    "question": "Como criar um usuário no Gestor de Despesas?",
+    "answer": "Para criar um usuário no Gestor de Despesas, abra um chamado em:\nCSC > Facilities > Gestor de Viagens > Permissão para Iniciar Processo\n\nOu acesse o link:\nhttps://fluig.fortbras.com.br:8444/portal/p/01/pageworkflowview?processID=falafort&coddep=1&codcel=2&codgrup=334&codatv=1469",
+    "keywords": ["gestor de despesas", "criar usuário", "acesso gestor", "novo usuário despesas"],
+    "variations": [
+      "como ter acesso ao gestor de despesas",
+      "preciso de acesso no gestor de despesas",
+      "novo usuário no sistema de despesas"
+    ]
+  },
+  {
+    "id": "fac_002",
+    "category": "Facilities",
+    "question": "Preciso de um usuário na plataforma de viagens. Como devo proceder?",
+    "answer": "Para solicitar um novo usuário na plataforma de viagens, abra um chamado em:\nCSC > Facilities > Agência de Viagens > Cadastro de Novo Usuário\n\nFaça o download da planilha disponível, preencha todas as informações necessárias e anexe a planilha ao chamado para que o cadastro seja realizado.",
+    "keywords": ["plataforma viagens", "usuário viagens", "acesso viagens corporativas", "agência de viagens", "cadastro viagens"],
+    "variations": [
+      "como usar a plataforma de viagens",
+      "preciso de acesso para reservar viagem",
+      "quero acesso à agência de viagens"
+    ]
+  },
+  {
+    "id": "fac_003",
+    "category": "Facilities",
+    "question": "Como posso alterar meus dados bancários no Gestor de Despesas?",
+    "answer": "Para alterar seus dados bancários no Gestor de Despesas, abra um chamado em:\nCSC > Facilities > Gestor de Viagens > Alterar Dados Bancários\n\nInforme as novas informações para que a atualização seja realizada pela equipe responsável.\n\nOu acesse o link:\nhttps://fluig.fortbras.com.br:8444/portal/p/01/pageworkflowview?processID=falafort&coddep=1&codcel=2&codgrup=334&codatv=1467",
+    "keywords": ["dados bancários", "alterar banco", "trocar conta bancária", "gestor despesas banco"],
+    "variations": [
+      "preciso atualizar minha conta bancária",
+      "mudar dados bancários no sistema",
+      "trocar banco no gestor de despesas"
+    ]
+  },
+  {
+    "id": "fac_004",
+    "category": "Facilities",
+    "question": "Como criar um usuário dentro da plataforma BR Supply?",
+    "answer": "Para criar um usuário na plataforma BR Supply, abra um chamado em:\nCSC > Facilities > BR Supply > Cadastro de Comprador\n\nFaça o download da planilha disponível, preencha todas as informações solicitadas e anexe a planilha preenchida ao chamado para que o cadastro seja realizado.",
+    "keywords": ["BR Supply usuário", "acesso BR Supply", "cadastro BR Supply", "comprador BR Supply"],
+    "variations": [
+      "preciso de acesso na BR Supply",
+      "como me cadastrar na BR Supply",
+      "quero usar a BR Supply"
+    ]
+  },
+  {
+    "id": "fac_005",
+    "category": "Facilities",
+    "question": "Digitei o KM errado na hora do abastecimento, como consertar?",
+    "answer": "Envie uma solicitação via Falafort, anexando a foto atual do painel.\n\nAcesse o Fluig: CSC > Facilities > Cartão combustível > Alteração de KM\n\nOu acesse o link:\nhttps://fluig.fortbras.com.br:8444/portal/p/01/pageworkflowview?processID=falafort&coddep=1&codcel=2&codgrup=6&codatv=10",
+    "keywords": ["km errado", "quilometragem errada", "corrigir km", "abastecimento km", "alterar quilometragem"],
+    "variations": [
+      "errei o km no abastecimento",
+      "como corrigir quilometragem errada",
+      "coloquei km incorreto"
+    ]
+  },
+  {
+    "id": "fac_006",
+    "category": "Facilities",
+    "question": "Estou com um carro reserva, como faço para abastecer?",
+    "answer": "Todo carro reserva retirado na locadora deve ser informado ao CSC via Falafort.\n\nAcesse o Fluig: CSC > Facilities > Cartão combustível > Cartão Coringa\n\nAnexe:\n• Documento do veículo;\n• Termo de responsabilidade assinado;\n• Foto do cartão coringa.\n\nSe a loja não possuir o cartão, informe no Fluig para que seja tratado da melhor forma.",
+    "keywords": ["carro reserva", "veículo reserva", "cartão coringa", "abastecer carro locadora", "combustível reserva"],
+    "variations": [
+      "como abastecer carro alugado",
+      "preciso abastecer veículo da locadora",
+      "cartão para carro reserva"
+    ]
+  },
+  {
+    "id": "fac_007",
+    "category": "Facilities",
+    "question": "Contratei um novo motorista, e agora?",
+    "answer": "A inclusão de motorista deve ser informada via Falafort.\n\nAcesse o Fluig: CSC > Facilities > Cartão Combustível > Inclusão de motorista\n\nAnexe a CNH e o termo de responsabilidade devidamente assinado ao chamado. Vamos responder com a senha única de abastecimento para o motorista!",
+    "keywords": ["novo motorista", "incluir motorista", "cadastrar motorista", "CNH motorista", "senha abastecimento"],
+    "variations": [
+      "como cadastrar motorista novo",
+      "preciso incluir motorista no sistema",
+      "novo motorista como liberar abastecimento"
+    ]
+  },
+  {
+    "id": "fac_008",
+    "category": "Facilities",
+    "question": "Recebi uma multa, o que eu faço?",
+    "answer": "Envie uma solicitação via Falafort, anexando a multa.\n\nAcesse o Fluig: CSC > Facilities > Cartão combustível > Envio de infração de trânsito\n\nOu acesse o link:\nhttps://fluig.fortbras.com.br:8444/portal/p/01/pageworkflowview?processID=falafort&coddep=1&codcel=2&codgrup=6&codatv=1574",
+    "keywords": ["multa", "infração de trânsito", "autuação", "multa veículo", "notificação de multa"],
+    "variations": [
+      "chegou uma multa de trânsito",
+      "como enviar multa para o CSC",
+      "recebi notificação de infração"
+    ]
+  },
+  {
+    "id": "fac_009",
+    "category": "Facilities",
+    "question": "Onde solicitar o CRLV do veículo?",
+    "answer": "Envie uma solicitação via Falafort.\n\nAcesse o Fluig: CSC > Facilities > Cartão combustível > Solicitação de CRLV\n\nOu acesse o link:\nhttps://fluig.fortbras.com.br:8444/portal/p/01/pageworkflowview?processID=falafort&coddep=1&codcel=2&codgrup=6&codatv=1573",
+    "keywords": ["CRLV", "documento do veículo", "licenciamento", "documentação carro", "solicitar CRLV"],
+    "variations": [
+      "preciso do CRLV do carro",
+      "como pedir o documento do veículo",
+      "onde fica o CRLV do carro da empresa"
+    ]
+  },
+  {
+    "id": "fac_010",
+    "category": "Facilities",
+    "question": "Como informar um sinistro?",
+    "answer": "Enviar a informação via e-mail para: GRO responsável pela loja e csc.frotas@fortbras.com\n\nIncluir no e-mail:\n• Relato completo do ocorrido;\n• Fotos do sinistro;\n• Boletim de ocorrência (emitido imediatamente após o acidente).",
+    "keywords": ["sinistro", "acidente veículo", "batida", "colisão", "comunicar acidente", "seguro veículo"],
+    "variations": [
+      "tive um acidente com o carro da empresa",
+      "como comunicar acidente de trânsito",
+      "bati o carro, o que faço",
+      "sinistro de veículo como proceder"
+    ]
+  },
+  {
+    "id": "fin_pre_001",
+    "category": "Finanças - Pré-contas",
+    "question": "Como enviar notificação de protesto ou cartório?",
+    "answer": "Acesse o Fluig e envie através do Falafort em:\nCSC > FINANÇAS > PRÉ CONTAS A PAGAR > NEGATIVAÇÃO DE TÍTULOS (CONTAS A PAGAR)",
+    "keywords": ["protesto", "cartório", "negativação", "notificação protesto", "título protestado"],
+    "variations": [
+      "recebi notificação de protesto",
+      "como enviar protesto para o financeiro",
+      "fui ao cartório o que faço"
+    ]
+  },
+  {
+    "id": "fin_pre_002",
+    "category": "Finanças - Pré-contas",
+    "question": "Como solicitar comprovante de pagamento?",
+    "answer": "Acesse o Fluig e envie através do Falafort em:\nTESOURARIA > CONTAS A PAGAR > COMPROVANTES",
+    "keywords": ["comprovante pagamento", "comprovante transferência", "comprovante contas a pagar", "recibo pagamento"],
+    "variations": [
+      "preciso do comprovante de pagamento",
+      "como pegar comprovante de pagamento",
+      "solicitar recibo de pagamento"
+    ]
+  },
+  {
+    "id": "fin_pre_003",
+    "category": "Finanças - Pré-contas",
+    "question": "Como solicitar ajuste no valor do título no Protheus?",
+    "answer": "Acesse o Fluig e envie através do Falafort em:\nCSC > FINANÇAS > PRÉ CONTAS A PAGAR > OUTROS",
+    "keywords": ["ajuste título", "corrigir valor título", "Protheus ajuste", "alterar valor conta a pagar"],
+    "variations": [
+      "valor do título está errado",
+      "preciso corrigir um lançamento no Protheus",
+      "como ajustar título no sistema"
+    ]
+  },
+  {
+    "id": "fin_con_001",
+    "category": "Finanças - Conciliação",
+    "question": "Como fazer lançamento de cartão parcelado emissor?",
+    "answer": "Efetuar lançamento gerando crédito ao cliente do valor dos juros.",
+    "keywords": ["cartão parcelado", "lançamento parcelado", "juros parcelamento", "emissor parcelado"],
+    "variations": [
+      "como lançar cartão parcelado",
+      "conciliação cartão parcelado",
+      "parcelamento no emissor como lançar"
+    ]
+  },
+  {
+    "id": "fin_con_002",
+    "category": "Finanças - Conciliação",
+    "question": "Como fazer estorno de PIX CIELO?",
+    "answer": "Acesse o Fluig e envie através do Falafort em:\nTESOURARIA > CONTAS A PAGAR > PAGAMENTOS > EVOLUÇÃO/REEMBOLSO DE CLIENTES",
+    "keywords": ["estorno PIX", "PIX CIELO", "estorno CIELO", "reembolso PIX", "devolver PIX"],
+    "variations": [
+      "preciso estornar um PIX",
+      "como devolver dinheiro de PIX",
+      "estorno de pagamento PIX CIELO"
+    ]
+  },
+  {
+    "id": "fin_con_003",
+    "category": "Finanças - Conciliação",
+    "question": "Venda antecipada, como efetuar lançamento?",
+    "answer": "Efetuar lançamento gerando crédito ao cliente, compensando o crédito assim que a venda for efetivada.",
+    "keywords": ["venda antecipada", "lançamento antecipado", "crédito antecipado", "antecipação de recebíveis"],
+    "variations": [
+      "como lançar venda antecipada",
+      "conciliação venda antecipada",
+      "como registrar antecipação"
+    ]
+  },
+  {
+    "id": "fin_con_004",
+    "category": "Finanças - Conciliação",
+    "question": "Cartão estornado, qual prazo de retorno para o cliente?",
+    "answer": "O prazo pode variar de acordo com o banco, mas normalmente é:\n• 7 dias para Débito;\n• 30 dias para Crédito.",
+    "keywords": ["prazo estorno cartão", "quanto tempo estorno", "devolução cartão prazo", "estorno crédito débito"],
+    "variations": [
+      "quando o estorno cai na conta",
+      "prazo para estorno no cartão",
+      "quantos dias para estornar cartão"
+    ]
+  },
+  {
+    "id": "fin_con_005",
+    "category": "Finanças - Conciliação",
+    "question": "Cliente pode pagar boleto no cartão?",
+    "answer": "Sim, o título deve ser liquidado/quitado com os dados do cartão, como Autorização e DOC (NSU).",
+    "keywords": ["boleto no cartão", "pagar boleto cartão", "liquidar título cartão", "NSU autorização"],
+    "variations": [
+      "aceita pagar boleto com cartão",
+      "posso usar cartão para pagar boleto",
+      "como liquidar boleto com cartão"
+    ]
+  },
+  {
+    "id": "cred_001",
+    "category": "Crédito e Cobrança",
+    "question": "Como solicitar a liberação de crédito para um cliente pessoa jurídica?",
+    "answer": "Acesse o Fluig e abra um chamado em:\nCSC > Crédito e Cobrança > Análise de Crédito > Solicitação de Limite de Crédito PJ.\n\nAnexe obrigatoriamente:\n• CNPJ e Razão Social do cliente;\n• Faturamento desejado e histórico de compras (se houver);\n• Documentação societária (contrato social, alterações) e balanço patrimonial ou DRE dos últimos 2 exercícios.\n\nA área de Modelagem de Dados de Crédito realizará a análise de risco com base em score interno, bureau de crédito (Serasa/Boa Vista) e capacidade de pagamento. O prazo de resposta é de até 2 dias úteis.",
+    "keywords": ["crédito PJ", "limite PJ", "pessoa jurídica crédito", "análise crédito", "solicitar limite", "abertura de crédito"],
+    "variations": [
+      "como liberar crédito para cliente",
+      "quero abrir crédito para empresa",
+      "como fazer análise de crédito PJ",
+      "liberação de limite para cliente novo"
+    ]
+  },
+  {
+    "id": "cred_002",
+    "category": "Crédito e Cobrança",
+    "question": "Como consultar o limite de crédito disponível de um cliente?",
+    "answer": "Acesse o sistema Protheus e consulte diretamente pelo cadastro do cliente:\nMódulo Financeiro > Contas a Receber > Cadastro de Clientes.\n\nCaso não tenha acesso ao Protheus, abra chamado no Fluig em:\nCSC > Crédito e Cobrança > Consulta de Limite.\n\nImportante: O limite aprovado é revisado periodicamente pela área de Crédito com base no comportamento de pagamento, alterações cadastrais e atualização de bureau.",
+    "keywords": ["consultar limite", "saldo limite", "limite disponível", "quanto crédito", "verificar limite"],
+    "variations": [
+      "qual é o limite de crédito do cliente",
+      "como ver o limite disponível",
+      "verificar saldo de crédito do cliente"
+    ]
+  },
+  {
+    "id": "cred_003",
+    "category": "Crédito e Cobrança",
+    "question": "O cliente está inadimplente. Qual o procedimento para bloqueio de crédito?",
+    "answer": "O bloqueio de crédito é realizado automaticamente pelo sistema quando o cliente atinge os parâmetros de inadimplência configurados (títulos vencidos acima do prazo de tolerância definido na política de crédito).\n\nCaso precise acionar bloqueio manual urgente, abra chamado no Fluig em:\nCSC > Crédito e Cobrança > Cobrança > Solicitação de Bloqueio Manual.\n\nInforme:\n• CNPJ/CPF do cliente;\n• Número(s) do(s) título(s) em atraso;\n• Motivo da urgência.\n\nO time de Crédito e Cobrança avaliará e executará o bloqueio em até 4 horas úteis.",
+    "keywords": ["inadimplente", "bloqueio crédito", "bloquear cliente", "cliente em atraso", "bloquear limite"],
+    "variations": [
+      "como bloquear cliente inadimplente",
+      "cliente não pagou quero bloquear",
+      "bloqueio manual de crédito",
+      "como suspender crédito do cliente"
+    ]
+  },
+  {
+    "id": "cred_004",
+    "category": "Crédito e Cobrança",
+    "question": "Como solicitar a renegociação de títulos em atraso de um cliente?",
+    "answer": "Acesse o Fluig e abra chamado em:\nCSC > Crédito e Cobrança > Cobrança > Renegociação de Títulos.\n\nAnexe:\n• Relação dos títulos em aberto (número, valor, vencimento);\n• Proposta do cliente (parcelamento, desconto, novo prazo);\n• Histórico de relacionamento e justificativa comercial.\n\nA área de Crédito avaliará viabilidade, poderá solicitar garantias adicionais e responderá com contra-proposta ou aprovação em até 3 dias úteis. Renegociações acima de R$ 50 mil requerem aprovação da Gerência de Crédito.",
+    "keywords": ["renegociação", "títulos em atraso", "parcelamento dívida", "negociação débito", "acordo financeiro"],
+    "variations": [
+      "cliente quer renegociar dívida",
+      "como fazer acordo com cliente inadimplente",
+      "parcelamento de débito vencido",
+      "negociação de títulos em aberto"
+    ]
+  },
+  {
+    "id": "cred_005",
+    "category": "Crédito e Cobrança",
+    "question": "Como emitir um boleto de cobrança ou segunda via para o cliente?",
+    "answer": "Acesse o Fluig e abra chamado em:\nCSC > Crédito e Cobrança > Emissão de Boleto > Segunda Via.\n\nInforme:\n• CNPJ/CPF do cliente;\n• Número do título ou nota fiscal;\n• E-mail para envio do boleto.\n\nO boleto será gerado e enviado ao cliente em até 1 dia útil. Para boletos com vencimento no mesmo dia, abra chamado com a flag \"URGENTE\" no título e acione via WhatsApp do time de Cobrança.",
+    "keywords": ["segunda via boleto", "emitir boleto", "boleto vencido", "2ª via", "reemissão boleto"],
+    "variations": [
+      "preciso de segunda via do boleto",
+      "como emitir novo boleto",
+      "boleto vencido preciso de novo",
+      "reenviar boleto para cliente"
+    ]
+  },
+  {
+    "id": "cred_006",
+    "category": "Crédito e Cobrança",
+    "question": "Como registrar o recebimento de um pagamento feito fora do sistema como depósito, transferência ou PIX?",
+    "answer": "Abra chamado no Fluig em:\nCSC > Crédito e Cobrança > Baixa Manual de Título.\n\nAnexe comprovante de pagamento com:\n• Data e valor da transação;\n• Nome/CNPJ do pagador;\n• Código de identificação (NSU, código de rastreio, chave PIX).\n\nInforme o número do título ou NF correspondente para que a equipe realize a baixa corretamente no Protheus. Prazo de execução: até 1 dia útil após confirmação da compensação bancária.",
+    "keywords": ["baixa manual", "pagamento fora do sistema", "PIX recebido", "depósito recebido", "baixa título"],
+    "variations": [
+      "cliente pagou por fora como dar baixa",
+      "recebemos PIX como registrar",
+      "como dar baixa em pagamento manual",
+      "transferência recebida como lançar"
+    ]
+  },
+  {
+    "id": "cred_007",
+    "category": "Crédito e Cobrança",
+    "question": "Um cliente foi enviado para protesto ou negativação. Como consultar a situação ou solicitar baixa após pagamento?",
+    "answer": "Para consultar situação de protesto, acesse o Fluig:\nCSC > Crédito e Cobrança > Cobrança > Consulta de Protesto/Negativação.\n\nPara solicitar baixa (após pagamento confirmado), abra chamado em:\nCSC > Crédito e Cobrança > Cobrança > Baixa de Protesto.\n\nAnexe:\n• Comprovante de pagamento;\n• Número do título protestado;\n• Dados do cartório (quando disponível).\n\nApós confirmação do pagamento, a equipe providenciará a anuência para retirada do protesto em até 2 dias úteis. Custas cartorárias são de responsabilidade do devedor, salvo negociação aprovada pela Gerência.",
+    "keywords": ["protesto", "negativação", "baixa protesto", "retirar protesto", "cliente negativado", "SPC SERASA"],
+    "variations": [
+      "cliente está protestado como limpar",
+      "como tirar protesto após pagamento",
+      "cliente negativado como resolver",
+      "baixa de protesto cartório"
+    ]
+  },
+  {
+    "id": "cred_008",
+    "category": "Crédito e Cobrança",
+    "question": "Como funciona a política de prazo de pagamento e quais condições são concedidas por padrão?",
+    "answer": "A política de crédito da Fortbras define prazos padrão de acordo com o perfil e segmento do cliente:\n\n• Clientes novos (sem histórico): prazo máximo de 30 dias, sujeito a aprovação de crédito.\n• Clientes ativos com bom histórico: prazos de 30/45/60 dias conforme limite aprovado.\n• Clientes estratégicos (grande conta): condições especiais negociadas com aprovação da Diretoria Comercial e Crédito.\n\nPrazos maiores ou condições diferenciadas exigem solicitação formal via Fluig:\nCSC > Crédito e Cobrança > Análise de Crédito > Solicitação de Condição Especial\ncom aprovação da área de Crédito e do GRO responsável.",
+    "keywords": ["prazo pagamento", "política crédito", "condições pagamento", "prazo cliente novo", "prazo 30 45 60 dias"],
+    "variations": [
+      "qual o prazo de pagamento para clientes",
+      "como funciona o prazo de crédito",
+      "condições de pagamento para cliente novo",
+      "posso dar mais prazo para o cliente"
+    ]
+  },
+  {
+    "id": "cred_009",
+    "category": "Crédito e Cobrança",
+    "question": "Como acionar o time de Crédito e Cobrança em casos críticos como cliente estratégico com dívida alta ou risco de insolvência?",
+    "answer": "Em casos críticos, siga o seguinte fluxo de escalonamento:\n\n1. Abra chamado URGENTE no Fluig: CSC > Crédito e Cobrança > Cobrança > Caso Crítico – Risco Elevado.\n2. Acione imediatamente o Gerente Regional de Operações (GRO) da loja envolvida.\n3. Entre em contato direto com a Coordenação de Crédito e Cobrança pelo e-mail credito.cobranca@fortbras.com.br, descrevendo o contexto, valor exposto e risco percebido.\n\nA área de Modelagem de Dados de Crédito acionará análise aprofundada de risco (score comportamental, histórico transacional, bureau atualizado) e apresentará relatório de exposição em até 24h úteis para suporte à tomada de decisão.",
+    "keywords": ["caso crítico", "risco elevado", "cliente estratégico dívida", "insolvência", "escalonamento", "GRO crédito"],
+    "variations": [
+      "cliente grande está devendo muito",
+      "caso urgente de crédito",
+      "cliente estratégico com risco de não pagar",
+      "como escalar caso crítico de cobrança"
+    ]
+  }
+]
